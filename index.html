@@ -1,0 +1,117 @@
+ <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css">
+    <title>company portfolio</title>
+  </head>
+  <body class="body">
+    <div>
+      <header class="header">
+        <div class="company-logo">
+          <figure>
+            <img src="images/company-logo.jpg" alt="company logo" />
+          </figure>
+        </div>
+      </header>
+      <nav class="site-menu">
+        <button class="toggle-menu" id="toggle-nav">toogle menu</button>
+        <ul class="menu hidden" id="nav-menu">
+          <li><a href="">home</a></li>
+          <li><a href="">about</a></li>
+          <li><a href="">service</a></li>
+          <li><a href="">contact</a></li>
+          <li class="button-link"><a href="">sign Up</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <main class="main">
+      <section class="hero">
+        <div class="hero_text">
+          <h2>Welcome to Our Website</h2>
+          <p>we provide the best services for our client</p>
+          <ul class="cta-buttons">
+            <li class="button"> <a href="" class="button_link">Get started</a></li>
+            <li class="button"><a href="" class="button_link">Learn more</a></li>
+          </ul>
+        </div>
+        <div class="hero_img">
+          <img src="images/hero-img2.svg" alt="team-picture" />
+        </div>
+      </section>
+
+      <section class="features">
+        <article class="feature">
+          <img src="icons/code-slash.svg" alt="software Development" class="feature_icon"/>
+          <h3>Custom Software Development</h3>
+          <p>
+            We build tailored solution that aligned with your business processes
+          </p>
+        </article>
+
+        <article class="feature">
+          <img src="icons/cloud-upload-fill.svg" alt="cloud integration" class="feature_icon"/>
+          <h3>Cloud integration services</h3>
+          <p>
+            Seamlessly migrate and optimaze your operations with secure cloud
+            solution
+          </p>
+        </article>
+
+        <article class="feature">
+          <img src="icons/headset.svg" alt="technical support"  class="feature_icon"/>
+          <h3>24/7 technical support</h3>
+          <p>Round-the-clock monitoring ensuring your system ru smoothly</p>
+        </article>
+      </section>
+
+      <section class="testimonials">
+
+        <h3 class="testimonial_heading">Why costumer trust Us</h3>
+
+        <div class="testimonial-container">
+
+          <figure class="testimonial">
+            <div>
+              <img src="icons/quote.svg" alt="quote-icon" class="testimonial_icon" />
+              <blockquote class="testimonial_text">After implementing thier software, our team effeciency skyrocketed. The ROI wa equivalent within the first quarter </blockquote>
+            </div>
+            <figcaption class="testimonial_author"> 
+              <span>tahir umar</span>
+            </figcaption>
+          </figure>
+
+
+          <figure class="testimonial">
+            <div>
+              <img src="icons/quote.svg" alt="quote-icon" class="testimonial_icon" />
+              <blockquote class="testimonial_text">Their 24/7 support team saved us during a crirtical system update</blockquote>
+            </div>
+            <figcaption class="testimonial_author">
+              <span>muhammad ahmad</span>
+            </figcaption>
+          </figure>
+
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <h3>join us now!</h3>
+        <div class="button signUp-button">
+          <a href="" class="button_link">Sign Up</a>
+        </div>
+      
+    </footer>
+
+    <script>
+      const btn = document.getElementById("toggle-nav");
+      const nav = document.getElementById("nav-menu");
+      btn.addEventListener("click",(e) => {
+        e.preventDefault();
+        nav.classList.toggle("hidden");
+      } )
+    </script>
+  </body>
+
+</html>
